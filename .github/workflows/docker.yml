@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     services:
       registry:
-        image: registry:3@sha256:f7f2ef46e524502a084096c8ed6dbc8c01e5728d5997642d9563bb4a8fc3338d
+        image: registry:3@sha256:41d26afe8fcc6a4207477775043700b6a3af939268b9d5b44b8af9bd6aeef2c0
         ports:
           - '5000:5000'
     env:
